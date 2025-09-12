@@ -1,4 +1,4 @@
-/* Estilos específicos para login y registro */
+
 .form-container {
     min-height: 100vh;
     display: flex;
@@ -359,7 +359,7 @@
     }
 }
 
-/* Efectos adicionales para mejorar UX */
+
 .input-group {
     position: relative;
 }

@@ -1,8 +1,4 @@
-/* ========================
-   PÁGINA PRINCIPAL - DIAMANTE AZUL
-   ======================== */
 
-/* Hero Section */
 .hero {
     min-height: 100vh;
     position: relative;
@@ -168,7 +164,7 @@
     animation-delay: 1.5s;
 }
 
-/* Features Section */
+
 .features {
     padding: 6rem 0;
     background: var(--bg);
@@ -521,7 +517,7 @@
     min-height: 120px;
 }
 
-/* Footer */
+
 .footer {
     background: var(--text);
     color: white;
@@ -607,7 +603,7 @@
     color: #94a3b8;
 }
 
-/* Animations */
+
 @keyframes slideInLeft {
     from {
         opacity: 0;

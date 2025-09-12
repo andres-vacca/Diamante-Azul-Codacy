@@ -1,4 +1,4 @@
-/* Estilos para dashboards */
+
 .dashboard {
     padding: 2rem;
     max-width: 1400px;
@@ -64,7 +64,7 @@
     line-height: 1.6;
 }
 
-/* Estadísticas Grid */
+
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -124,7 +124,7 @@
     gap: 0.5rem;
 }
 
-/* Dashboard Grid Principal */
+
 .dashboard-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -220,7 +220,7 @@
     box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
 }
 
-/* Navbar específico para dashboard */
+
 .navbar {
     background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
     padding: 1rem 2rem;
@@ -282,7 +282,7 @@
     letter-spacing: 0.5px;
 }
 
-/* Estilos específicos para empleado */
+
 .dashboard-header.empleado {
     background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
 }
@@ -311,7 +311,7 @@
     color: #f5576c;
 }
 
-/* Perfil de cliente */
+
 .profile-section {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -384,7 +384,7 @@
     font-size: 1.1rem;
 }
 
-/* Servicios Grid para cliente */
+
 .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -477,7 +477,7 @@
     box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
 }
 
-/* Alertas en dashboard */
+
 .alert-success.dashboard {
     background: linear-gradient(135deg, #f0fff4, #e6fffa);
     color: #2d7d32;
@@ -492,7 +492,7 @@
     box-shadow: 0 4px 12px rgba(45, 125, 50, 0.15);
 }
 
-/* Responsive Design */
+
 @media (max-width: 1200px) {
     .dashboard {
         padding: 1.5rem;

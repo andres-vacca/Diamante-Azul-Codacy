@@ -31,9 +31,7 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* ========================
-   NAVBAR
-   ======================== */
+
 .navbar {
   position: fixed;
   top: 0;
@@ -94,9 +92,7 @@ body {
   width: 100%;
 }
 
-/* ========================
-   ACTIONS
-   ======================== */
+
 .nav-actions {
   display: flex;
   align-items: center;
@@ -118,9 +114,7 @@ body {
   transform: scale(1.1);
 }
 
-/* ========================
-   USER MENU
-   ======================== */
+
 .user-menu {
   position: relative;
 }
@@ -188,9 +182,7 @@ body {
   color: var(--primary);
 }
 
-/* ========================
-   MODAL
-   ======================== */
+
 .modal {
   position: fixed;
   top: 0;
@@ -290,9 +282,7 @@ body {
   background: var(--primary-dark);
 }
 
-/* ========================
-   RESPONSIVE
-   ======================== */
+
 @media (max-width: 768px) {
   .navbar {
     padding: 0 1rem;

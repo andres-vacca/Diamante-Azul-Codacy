@@ -1,6 +1,4 @@
-/* ========================
-   FORMULARIOS DE AUTENTICACIÓN - DIAMANTE AZUL
-   ======================== */
+
 
 .form-container {
     min-height: 100vh;
@@ -54,7 +52,7 @@
     animation: slideUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-/* Formulario de registro más ancho */
+
 .register-form {
     max-width: 520px;
 }
@@ -67,9 +65,7 @@
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* ========================
-   HEADER DEL FORMULARIO
-   ======================== */
+
 
 .form-header {
     text-align: center;
@@ -118,9 +114,7 @@
     font-weight: 400;
 }
 
-/* ========================
-   CAMPOS DEL FORMULARIO
-   ======================== */
+
 
 .auth-form {
     display: flex;
@@ -192,9 +186,7 @@
     border-color: rgba(59, 130, 246, 0.5);
 }
 
-/* ========================
-   OPCIONES DEL FORMULARIO
-   ======================== */
+
 
 .form-options {
     display: flex;
@@ -261,9 +253,7 @@
     width: 100%;
 }
 
-/* ========================
-   BOTÓN PRINCIPAL
-   ======================== */
+
 
 .form-submit-btn {
     background: linear-gradient(135deg, var(--primary), #3b82f6);
@@ -319,9 +309,7 @@
     transform: translateY(-1px);
 }
 
-/* ========================
-   DIVISOR Y BOTONES SOCIALES
-   ======================== */
+
 
 .divider {
     display: flex;
@@ -391,9 +379,7 @@
     background: rgba(24, 119, 242, 0.05);
 }
 
-/* ========================
-   PIE DEL FORMULARIO
-   ======================== */
+
 
 .form-footer {
     text-align: center;
@@ -436,9 +422,7 @@
     width: 100%;
 }
 
-/* ========================
-   ENLACE ACTIVO EN DROPDOWN
-   ======================== */
+
 
 .user-dropdown .active-link {
     background: var(--primary) !important;
@@ -451,9 +435,7 @@
     color: white !important;
 }
 
-/* ========================
-   RESPONSIVE DESIGN
-   ======================== */
+
 
 @media (max-width: 480px) {
     .form-container {
@@ -510,9 +492,7 @@
     }
 }
 
-/* ========================
-   ANIMACIONES
-   ======================== */
+
 
 @keyframes slideUp {
     from {
@@ -536,9 +516,6 @@
     }
 }
 
-/* ========================
-   EFECTOS ADICIONALES
-   ======================== */
 
 .form-wrapper::before {
     content: '';
@@ -562,9 +539,7 @@
     opacity: 0.2;
 }
 
-/* ========================
-   TRANSICIONES SUAVES
-   ======================== */
+
 
 * {
     transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
