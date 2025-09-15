@@ -4,7 +4,7 @@ class CONECTAR
 {
     private $servidor = "localhost";
     private $usuario = "root";
-    private $basedatos = "Diamante_Azul";
+    private $basedatos = "diamante_azul_corregido";
     private $password = "";
 
     public function conexion() 

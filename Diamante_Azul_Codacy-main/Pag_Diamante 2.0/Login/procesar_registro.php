@@ -32,7 +32,7 @@ if ($_POST) {
     $conexion = $conectar->conexion();
     
     // Verificar si el usuario ya existe
-    $sql_check = "SELECT * FROM cargo WHERE nombreusu = ?";
+    $sql_check = "SELECT * FROM clientes WHERE nombre_completo = ?";
     $stmt_check = mysqli_prepare($conexion, $sql_check);
     mysqli_stmt_bind_param($stmt_check, "s", $usuario);
     mysqli_stmt_execute($stmt_check);
@@ -44,7 +44,7 @@ if ($_POST) {
     }
     
     // Verificar si el documento ya existe (TipoDocumento es bigint)
-    $sql_doc = "SELECT * FROM Cliente WHERE TipoDocumento = ?";
+    $sql_doc = "SELECT * FROM clientes WHERE tipo_documento = ?";
     $stmt_doc = mysqli_prepare($conexion, $sql_doc);
     mysqli_stmt_bind_param($stmt_doc, "i", $documento); // "i" para integer/bigint
     mysqli_stmt_execute($stmt_doc);
@@ -66,7 +66,7 @@ if ($_POST) {
         $nuevo_id = ($fila_max['max_id'] ?? 0) + 1;
         
         // Insertar en tabla Cliente (TipoDocumento y telefonocliente son bigint)
-        $sql_cliente = "INSERT INTO Cliente (idCliente, nomCliente, TipoDocumento, Direccion, telefonocliente) VALUES (?, ?, ?, ?, ?)";
+        $sql_cliente = "INSERT INTO clientes (id_cliente, nombre_completo, tipo_documento, telefono, direccion) VALUES (?, ?, ?, ?, ?)";
         $stmt_cliente = mysqli_prepare($conexion, $sql_cliente);
         mysqli_stmt_bind_param($stmt_cliente, "isisi", $nuevo_id, $nombre, $documento, $direccion, $telefono);
         
